@@ -4,6 +4,7 @@
 * SiraUtil 3.0.6
 * HttpSiraStatus 7.1.4
 * HttpStatusExtention 4.0.5
+
 **Beat Saber HTTP Status is not supported by BeatSaber 1.21 (as of 2022/5/3)**
 
 ## Beat Saber 1.19.0
