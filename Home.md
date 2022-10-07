@@ -5,7 +5,9 @@
 * HttpSiraStatus 7.1.4-8.0.3
 * HttpStatusExtention 4.0.5-5.0.0
 
-**Beat Saber HTTP Status is not supported by BeatSaber 1.21 (as of 2022/5/3)**
+**Beat Saber HTTP StatusはBeatSaber 1.21以降サポートされていません**
+
+**Beat Saber HTTP Status is not supported since BeatSaber 1.21**
 
 ## Beat Saber 1.19.0
 * BS Utils 1.11.2
