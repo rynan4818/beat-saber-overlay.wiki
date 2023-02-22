@@ -1,4 +1,10 @@
 # 動作確認環境 (System Requirements)
+## Beat Saber 1.26.0-1.27.0
+* websocket-sharp 1.0.4
+* SiraUtil 3.0.6-3.1.2
+* HttpSiraStatus 9.0.0-9.0.3
+* HttpStatusExtention 6.0.0
+
 ## Beat Saber 1.20.0-1.25.0
 * websocket-sharp 1.0.4
 * SiraUtil 3.0.6-3.1.2
